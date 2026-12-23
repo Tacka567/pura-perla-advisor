@@ -69,8 +69,9 @@ The product links were checked against the catalogue and all 12 official product
 3. For a manual deploy, upload only the files inside `netlify-site/`. Do not upload the project root or its Markdown documentation.
 4. For a Git-connected deploy, leave the base directory at the project root, leave the build command empty, and set the publish directory to `netlify-site`.
 5. No build command is needed. The site is static.
-6. Open the generated Netlify URL and test the questionnaire and product links.
-7. To publish later changes, upload the updated `netlify-site/` contents to the same Netlify site.
+6. The publish folder's `index.html` is served automatically at the root Netlify URL, so visitors do not need to add a page filename to the URL.
+7. Open the generated Netlify URL and test the questionnaire and product links.
+8. To publish later changes, upload the updated `netlify-site/` contents to the same Netlify site.
 
 The official Pura Perla assets and product links require internet access.
 

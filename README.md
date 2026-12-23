@@ -28,7 +28,7 @@ There is no build step, framework, package manager, or backend. The page loads t
 ```text
 pura-perla-advisor/
 ├── netlify-site/            Netlify publish root
-│   ├── app.html             Application page and script loading order
+│   ├── index.html           Application page and script loading order
 │   ├── styles.css           Layout, colors, buttons, and responsive styles
 │   ├── app.js               Questionnaire, flags, routines, and results
 │   ├── products.js          Original product catalogue (do not edit)
@@ -45,14 +45,14 @@ pura-perla-advisor/
 ## Run locally
 
 1. Open this folder in VS Code or File Explorer.
-2. Open `netlify-site/app.html` in a browser. The app is static and has no installation step.
-3. If your browser restricts local files, open `netlify-site/app.html` with the VS Code Live Server extension, if installed.
+2. Open `netlify-site/index.html` in a browser. The app is static and has no installation step.
+3. If your browser restricts local files, open `netlify-site/index.html` with the VS Code Live Server extension, if installed.
 
 The application does not send questionnaire answers to a server. Answers are held in JavaScript memory while the page is open.
 
 ## How the questionnaire works
 
-1. `app.html` loads the data scripts before `app.js`, so the data arrays exist when the application starts.
+1. `index.html` loads the data scripts before `app.js`, so the data arrays exist when the application starts.
 2. `showWelcome()` creates the welcome screen. `startQuestionnaire()` clears old answers and starts at question one.
 3. `showQuestion()` reads the current item from `QUESTIONS`, creates the option buttons, and displays progress.
 4. `selectSingleOption()` saves one answer. `selectMultipleOption()` adds or removes selected values in an array.
@@ -65,7 +65,7 @@ The product cards show short text taken from the catalogue description. Stock la
 
 ## Testing
 
-The original test script is loaded by `netlify-site/app.html`. To run its 14 routine cases:
+The original test script is loaded by `netlify-site/index.html`. To run its 14 routine cases:
 
 1. Open the browser developer console.
 2. Enter `runTests(getRoutine)`.
